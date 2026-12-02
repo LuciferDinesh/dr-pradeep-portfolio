@@ -443,7 +443,7 @@ export default function Home() {
                 <Phone size={16} strokeWidth={1.5} /> Call {phoneDisplay}
               </a>
               <a className="btn-secondary" href={`mailto:${email}`}>
-                Email Clinic <ArrowUpRight size={16} strokeWidth={1.5} />
+                Email <ArrowUpRight size={16} strokeWidth={1.5} />
               </a>
             </div>
           </div>
