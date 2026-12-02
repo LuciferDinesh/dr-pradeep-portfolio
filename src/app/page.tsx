@@ -184,8 +184,8 @@ export default function Home() {
                 MS Orthopedics — Managing Director &amp; Chief Consultant
               </p>
               <p className="hero-lead">
-                Surgical practice focused on joint replacement, arthroscopy, sports injury repair,
-                and fracture trauma at JJ Hospital in Tuni, open 24/7.
+                My surgical practice focuses on joint replacement, arthroscopy, sports injury
+                repair, and fracture trauma at JJ Hospital in Tuni, open 24/7.
               </p>
               <div className="hero-actions">
                 <a className="btn-primary" href={phoneHref}>
@@ -273,19 +273,19 @@ export default function Home() {
           <div className="profile-grid">
             <div className="profile-prose">
               <p className="profile-lead">
-                Practicing orthopedic surgery since 2016, with 5,000+ procedures
+                I have been practicing orthopedic surgery since 2016, with 5,000+ procedures
                 performed across trauma, arthroplasty, and arthroscopy.
               </p>
               <p>
-                Dr. Kowri Pradeep Kumar currently serves as Managing Director and Chief Consultant
-                of Orthopedics at JJ Hospital in Tuni, Andhra Pradesh, where emergency trauma and
-                orthopedic consultations operate 24/7.
+                I currently serve as Managing Director and Chief Consultant of Orthopedics at JJ
+                Hospital in Tuni, Andhra Pradesh, which is open 24/7 for orthopedic and trauma
+                care.
               </p>
               <p>
-                Prior to leading JJ Hospital, he served as Chief Consultant of Orthopedics at
-                Jupiter Hospitals and Sun Star Hospitals in Rajahmundry, building a surgical
-                practice centered on joint replacement, knee and shoulder arthroscopy, sports
-                injuries, spine care, and pediatric orthopedics.
+                Prior to leading JJ Hospital, I served as Chief Consultant of Orthopedics at
+                Jupiter Hospitals and Sun Star Hospitals in Rajahmundry, building my surgical
+                practice around joint replacement, knee and shoulder arthroscopy, sports injuries,
+                spine care, and pediatric orthopedics.
               </p>
             </div>
 
@@ -414,7 +414,7 @@ export default function Home() {
             <h2 className="section-heading">Appointments &amp; hospital location</h2>
             <p className="contact-lead">
               For fracture emergencies, joint replacement consultations, or arthroscopy evaluation,
-              contact Dr. Kowri Pradeep Kumar directly at JJ Hospital, Tuni.
+              reach me directly at JJ Hospital, Tuni.
             </p>
 
             <div className="contact-ledger">
